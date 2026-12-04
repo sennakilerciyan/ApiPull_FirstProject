@@ -49,19 +49,7 @@ namespace Files
             }
             
 
-            /* File.WriteAllText("C:\\C#\\ApiOefenen\\LocalFiles\\persoon.json", """{"naam": "Senna", "leeftijd": 19}""");
-
-              string inhoud = File.ReadAllText("C:\\C#\\ApiOefenen\\LocalFiles\\persoon.json");
-
-              WriteLine(inhoud);
-              var options = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
-              Persoon p = JsonSerializer.Deserialize<Persoon>(inhoud, options);
-
-              if (p != null)
-              {
-                  WriteLine(p.Naam);
-                  WriteLine(p.Leeftijd);
-              }*/
+            
         }
     }
 
